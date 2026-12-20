@@ -540,6 +540,7 @@ Production rule: define a closed task, machine-checkable oracle, maximum step co
 
 - **[Synapse](https://github.com/Supersynergy/synapse-memory)**<br>
   Focus: Local cited memory with recovery checkpoints
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 </details>
 
