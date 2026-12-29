@@ -549,7 +549,7 @@ Memory is a product decision, not a vector-store checkbox: define retention, del
 ## Observability and evaluation
 
 <details>
-<summary><strong>📋 Show 9 entries</strong></summary>
+<summary><strong>📋 Show 10 entries</strong></summary>
 
 - **[Harbor](https://github.com/harbor-framework/harbor)**<br>
   Focus: Evaluation environments and agent adapters
@@ -577,6 +577,9 @@ Memory is a product decision, not a vector-store checkbox: define retention, del
 
 - **[Mission Control](https://github.com/builderz-labs/mission-control)**<br>
   Focus: Agent dispatch and operations
+
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)**<br>
+  Focus: Comparing n8n mission runs and inspecting per-observation receipts
 
 </details>
 
