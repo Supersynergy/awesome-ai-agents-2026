@@ -216,6 +216,10 @@ Choose the tool access your task needs. Check the actual result before relying o
   Delivery: Hosted<br>
   Use case: General-purpose autonomous task execution
 
+- **[remio](https://www.remio.ai/)**<br>
+  Delivery: Desktop (macOS and Windows)<br>
+  Use case: Research across files, meetings, and connected sources and produce editable Office files
+
 - **[Replit Agent](https://replit.com/ai)**<br>
   Delivery: Hosted<br>
   Use case: Build and deploy applications from natural language
